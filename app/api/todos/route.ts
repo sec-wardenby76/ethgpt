@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 import { Todos } from "../../../lib/TodosClass";
 
 export async function GET() {
+  console.log('Todos.getTodos(): ', Todos.getTodos());
   return NextResponse.json(
     {
       todos: Todos.getTodos(),
